@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.env
+venv/
+mujoco_audio/
+
+# Large/generated files
+data/
+dataset/
+results/audio_cnn.pth
+
+# OS
+.DS_Store
+Thumbs.db
